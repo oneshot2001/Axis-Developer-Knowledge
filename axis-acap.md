@@ -85,7 +85,7 @@ video and inference.
 
 ## APIS
 
-**Docs** (https://developer.axis.com/acap/api/):
+**Docs** (https://developer.axis.com/acap/api/, the page's "Axis APIs" group):
 
 - Edge Storage APIs (Axstorage), Recording Notify, Recording Search, Recording Playback
 - Event API (Axevent)

@@ -42,8 +42,7 @@ the end of each of those two files has the detail.
 - Vision Transformer support claims
 - DLPU scheduling rules, memory watchdog rules, the firmware compatibility matrix, the 60 second
   event subscription lifetime, the NDAA statement in `axis-vapix.md`
-- `axisx-voice-patterns.md` and `competitive-context.md`: sales notes, which this repository no
-  longer covers
+- `axisx-voice-patterns.md` and `competitive-context.md`
 - Slash commands in `CLAUDE.md` that this repository never contained
 - The folder paths (`api/`, `development/`, `intelligence/`, `resources/`) that never existed.
   The files are in the repository root.
